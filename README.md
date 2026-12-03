@@ -2,6 +2,8 @@
 
 End-to-end data preparation and semantic data modeling project built in **Microsoft Power BI** and **Power Query (M)**. This case study demonstrates how three messy, unstandardized raw tables (`Fact_Sales`, `Dim_Customers`, and `Dim_Products`) were cleaned, validated to **100% column quality**, and structured into a single-direction **Star Schema** ready for DAX calculations and reporting.
 
+> **Note on Table Previews:** All table screenshots below show a **sample preview of the first 15 rows** in Power Query Editor before/after transformation, while column quality profiles (`Valid`, `Error`, `Empty`) and summary metrics reflect the full dataset.
+
 ---
 
 ## Project Summary
@@ -23,10 +25,10 @@ End-to-end data preparation and semantic data modeling project built in **Micros
 * **ID & Text Standardization:** Stripped the `ID-` prefix from `Invoice ID` (`ID-5` → `5`), standardized `Channel` (`OnLine` → `Online`), and shortened `Customer Type` (`Loyal Customer` → `Loyal`).
 * **Feature Engineering:** Added calculated columns for **`Revenue`**, **`Cost`**, and **`Profit`**.
 
-### Before Cleaning
+### Before Cleaning *(Sample of first 15 rows)*
 ![Fact_Sales Before](sales-before.png)
 
-### After Cleaning
+### After Cleaning *(Sample of first 15 rows)*
 ![Fact_Sales After](sales-after.png)
 
 ---
@@ -39,10 +41,10 @@ End-to-end data preparation and semantic data modeling project built in **Micros
 * **String Reversal & Casing Fix:** Reversed backwards uppercase first names (`MASSE` → `Essam`, `REEBA` → `Abeer`, `NASSAH` → `Hassan`) using `Text.Reverse` and `Text.Proper`.
 * **Column Merging & Key Validation:** Merged `First Name` and `Last Name` into **`Full Name`** and verified `Customer ID` uniqueness (`24` distinct = `24` unique).
 
-### Before Cleaning
+### Before Cleaning *(Sample of first 15 rows)*
 ![Dim_Customers Before](customers-before.png)
 
-### After Cleaning
+### After Cleaning *(Sample of first 15 rows)*
 ![Dim_Customers After](customers-after.png)
 
 ---
@@ -54,10 +56,10 @@ End-to-end data preparation and semantic data modeling project built in **Micros
 * **Noise & Blank Row Filtering:** Removed top title rows (`Product Categories List!`) and `null` spacer rows across combined category sheets.
 * **Header Promotion:** Promoted row 7 (`Product ID`, `Product Name`, `Brand`, `Product URL`) to proper column headers with **100% Valid** quality across every column.
 
-### Before Cleaning
+### Before Cleaning *(Sample of first 15 rows)*
 ![Dim_Products Before](products-before.png)
 
-### After Cleaning
+### After Cleaning *(Sample of first 15 rows)*
 ![Dim_Products After](products-after.png)
 
 ---
