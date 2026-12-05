@@ -11,12 +11,12 @@ An end-to-end Business Intelligence and Data Analytics solution transforming raw
 ### Page 1: Retail Sales & Profitability Overview
 Tracks executive KPIs (`81.23M` Total Revenue, `39.35M` Total Cost, `41.88M` Total Profit, `51.56%` Profit Margin, `1.26M` Total Qty Sold), multi-year & monthly seasonality trends, category profitability, top-performing products, and regional performance across cities.
 
-![Overview Dashboard](1_Sales_Profitability_Analysis.png)
+![Overview Dashboard](Dashboard_1.png)
 
 ### Page 2: Product Risk & Team Performance
 Diagnoses unit economics (`$1.98K` Avg Order Value, `30.86` Avg Qty/Order, `1.74M` Avg Profit/Customer), flags low-margin SKUs (`38` out of `100` products) via a **Product Profitability Matrix (Scatter Chart)**, highlights top profit-generating customers, evaluates sales representative performance, and compares revenue across gender and product categories.
 
-![Product Risk & Team Performance Dashboard](2_Sales_Profitability_Analysis.png)
+![Product Risk & Team Performance Dashboard](Dashboard_2.png)
 
 ---
 
