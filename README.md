@@ -9,22 +9,22 @@ An end-to-end Business Intelligence and Data Analytics solution transforming raw
 ## 📊 Dashboard Preview
 
 ### Page 1: Retail Sales & Profitability Overview
-Tracks executive KPIs (`81.23M` Total Revenue, `41.88M` Total Profit, `51.56%` Profit Margin, `+33.7%` YoY Growth), multi-year & monthly seasonality trends, category profitability, top-performing products, and regional performance across cities.
+Tracks executive KPIs (`81.23M` Total Revenue, `39.35M` Total Cost, `41.88M` Total Profit, `51.56%` Profit Margin, `1.26M` Total Qty Sold), multi-year & monthly seasonality trends, category profitability, top-performing products, and regional performance across cities.
 
-![Overview Dashboard](01_Dashboard.png)
+![Overview Dashboard](1_Sales_Profitability_Analysis.png)
 
 ### Page 2: Product Risk & Team Performance
-Diagnoses unit economics (`$1.98K` Avg Order Value, `30.86` Avg Qty/Order, `1.74M` Avg Profit/Customer), flags low-margin SKUs (`38` products) via a **Product Profitability Matrix (Scatter Chart)**, highlights top profit-generating customers, evaluates sales representative performance, and compares revenue across gender and product categories.
+Diagnoses unit economics (`$1.98K` Avg Order Value, `30.86` Avg Qty/Order, `1.74M` Avg Profit/Customer), flags low-margin SKUs (`38` out of `100` products) via a **Product Profitability Matrix (Scatter Chart)**, highlights top profit-generating customers, evaluates sales representative performance, and compares revenue across gender and product categories.
 
-![Product Risk & Team Performance Dashboard](02_Dashboard.png)
+![Product Risk & Team Performance Dashboard](2_Sales_Profitability_Analysis.png)
 
 ---
 
 ## 🛠️ Tech Stack & Core Skills
-* **ETL & Data Cleaning:** Power Query (M Language)
-* **Data Modeling:** Dimensional Modeling (Star Schema: `Fact_Sales`, `Dim_Products`, `Dim_Customers`, `Dim_Date`)
-* **Business Logic & KPIs:** DAX (Time Intelligence YoY Growth, Margin Segmentation, Customer & Order Metrics)
-* **Data Visualization:** Microsoft Power BI (Corporate Minimalist UI, Synced Slicers, Scatter Matrix, Conditional Data Bars)
+- **ETL & Data Cleaning:** Power Query (M Language)
+- **Data Modeling:** Dimensional Modeling (Star Schema: `Fact_Sales`, `Dim_Products`, `Dim_Customers`, `Dim_Date`)
+- **Business Logic & KPIs:** DAX (Revenue, Cost, Profit, Margin Segmentation, Customer & Order Unit Economics)
+- **Data Visualization:** Microsoft Power BI (Corporate Minimalist UI, Synced Slicers, Clear All Filters Bookmark, Scatter Matrix, Conditional Data Bars)
 
 ---
 
@@ -56,10 +56,10 @@ Designed a clean **Star Schema** with one-to-many (`1:*`) single-direction relat
 ---
 
 ## 💡 Key Business & Data Quality Insights
-1. **Consistent YoY Expansion:** Revenue and profit grew by **+33.7% YoY**, with peak monthly revenue occurring in **August (`7.2M`)** and **March (`7.1M`)**.
+1. **Steady Multi-Year Performance & Seasonality:** Annual revenue remained stable across 2020–2023 (`19.97M` to `20.48M`), with peak monthly revenue occurring in **August (`7.2M`)** and **March (`7.1M`)**.
 2. **Category Drivers:** **Women's Fashion (`10.4M`)**, **Girls' Fashion (`9.9M`)**, and **Boys' Fashion (`9.5M`)** lead overall revenue, while **Men's Fashion (`7.9M` revenue vs. `2.6M` profit)** shows noticeable margin compression compared to **Beauty & Personal Care (`5.5M` profit on `8.5M` revenue)**.
 3. **SKU Margin Risk:** **38 out of 100 active products** operate at low profit margins, with items like *Grooming Kit (`1.2K` profit)* and *Carry On Luggage (`10.7K` profit)* requiring pricing or supplier cost review.
-4. **Data Quality Recommendation (CRM & POS):** Approximately half of recorded transactions lack customer demographic attributes (`Gender = Blank`) or assigned sales representative IDs. Enforcing mandatory customer/rep capture at checkout is recommended to unlock 100% demographic and team attribution.
+4. **Data Quality Recommendation (CRM & POS):** Approximately half of recorded transactions lack customer demographic attributes or assigned sales representative IDs. Enforcing mandatory customer/rep capture at checkout is recommended to unlock complete demographic and team attribution.
 
 ---
 
